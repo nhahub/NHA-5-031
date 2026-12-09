@@ -52,6 +52,7 @@ data behind egypt/
 │  ├─ Bronze/                  # Bronze table/schema definitions and queries
 │  ├─ Silver/                  # Silver transformation, cleaning, and validation SQL scripts
 │  └─ Gold/                    # Gold curated view/table SQL scripts
+├─ Web/                        # Unified Website (HTML, CSS, JavaScript)
 └─ README.md
 ```
 
