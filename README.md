@@ -32,3 +32,18 @@ Databricks Data Warehouse (Medallion Architecture — SQL, Spark SQL, Python)
    └── Gold   : Curated, analysis-ready tables & exports (filtered columns for downstream use)
    ├──▶ Power BI Dashboard (Charts & Egypt Map visualization)
    └──▶ Databricks Job -> Telegram AI Chatbot (Gemini + python-telegram-bot, asyncio & threading)
+
+data behind egypt/
+├─ AI/                         # Telegram AI chatbot source code (Gemini + python-telegram-bot)
+├─ Data/
+│  ├─ Chatbot Data/            # Exported JSON datasets used by the Telegram chatbot
+│  └─ Dashboard Data/          # Curated datasets and Power BI files used for visualization
+├─ Notebook/
+│  ├─ Bronze/                  # Raw ingestion notebooks (CSV/Excel to Bronze)
+│  ├─ Silver/                  # Data cleaning, deduplication, sorting, and null-handling notebooks
+│  └─ Gold/                    # Curation, column filtering, and export notebooks
+├─ SQL/
+│  ├─ Bronze/                  # Bronze table/schema definitions and queries
+│  ├─ Silver/                  # Silver transformation, cleaning, and validation SQL scripts
+│  └─ Gold/                    # Gold curated view/table SQL scripts
+└─ README.md
