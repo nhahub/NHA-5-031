@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Behind Egypt</title>
+<script>
+document.documentElement.classList.add('js');
+try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}
+function openBox(i){document.getElementById('lbImg').src=i.currentSrc||i.src;document.getElementById('lb').classList.add('on')}
+var DIRS=['assets/','','Assets/','images/'],EXTS=['png','jpg','jpeg','webp'];
+function imgErr(i){
+  var k=+(i.dataset.k||0),list=[];
+  DIRS.forEach(function(d){EXTS.forEach(function(e){list.push(d+i.dataset.n+'.'+e)})});
+  if(k<list.length){i.dataset.k=k+1;i.src=list[k]}else i.closest('figure').classList.add('missing');
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="orbs"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div></div>
+
+<!-- Tutankhamun mask (transparent line art) -->
+<div id="pharaoh" aria-hidden="true">
+<svg viewBox="0 0 400 600">
+  <defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" style="stop-color:var(--gold);stop-opacity:.34"/>
+    <stop offset="1" style="stop-color:var(--teal);stop-opacity:.12"/>
+  </linearGradient></defs>
+
+  <!-- broad collar -->
+  <path class="pl" d="M40 436 C50 540 120 590 200 598 C280 590 350 540 360 436 Q200 482 40 436Z"/>
+  <path class="pf" d="M52 450 C62 540 124 580 200 586 C276 580 338 540 348 450"/>
+  <path class="pt" d="M64 458 C74 530 130 566 200 572 C270 566 326 530 336 458"/>
+  <path class="pf" d="M78 466 C86 520 136 550 200 556 C264 550 314 520 322 466"/>
+  <path class="pd" d="M92 474 C100 510 142 534 200 540 C258 534 300 510 308 474"/>
+  <path class="pd" d="M44 444 C54 546 122 594 200 603 C278 594 346 546 356 444"/>
+
+  <!-- plaited beard -->
+  <path class="pl" d="M188 330 L186 400 Q186 426 200 436 Q216 428 214 402 L212 330Z"/>
+  <path class="pf" d="M187 348H213 M186 364H214 M186 380H214 M186 396H214 M190 412H210"/>
+
+  <!-- nemes headdress with face opening -->
+  <path class="pl" fill-rule="evenodd" d="M200 16 C128 16 90 64 86 138 L80 250 L56 428 Q100 446 148 430 L156 340 Q200 352 244 340 L252 430 Q300 446 344 428 L320 250 L314 138 C310 64 272 16 200 16 Z M200 120 C158 120 144 178 144 240 C144 296 168 328 200 332 C232 328 256 296 256 240 C256 178 242 120 200 120 Z"/>
+  <path class="pt" d="M104 96 Q200 36 296 96 M96 122 Q200 52 304 122"/>
+  <path class="pf" d="M100 70 Q200 10 300 70"/>
+  <path class="pt" d="M85 150H150 M84 170H146 M83 190H145 M82 210H144 M81 230H144 M315 150H250 M316 170H254 M317 190H255 M318 210H256 M319 230H256"/>
+  <path class="pt" d="M77 270H146 M75 290H146 M72 310H146 M69 330H146 M66 350H152 M64 370H152 M61 390H151 M58 410H150"/>
+  <path class="pt" d="M323 270H254 M325 290H254 M328 310H254 M331 330H254 M334 350H248 M336 370H248 M339 390H249 M342 410H250"/>
+  <path class="pf" d="M76 280H146 M73 300H146 M70 320H146 M67 340H146 M65 360H152 M62 380H152 M59 400H151 M324 280H254 M327 300H254 M330 320H254 M333 340H254 M335 360H248 M338 380H248 M341 400H249"/>
+
+  <!-- face -->
+  <path class="pl" d="M200 120 C158 120 144 178 144 240 C144 296 168 328 200 332 C232 328 256 296 256 240 C256 178 242 120 200 120 Z"/>
+  <path class="pf" d="M146 138 Q200 124 254 138"/>
+
+  <!-- vulture (left) and cobra (right) -->
+  <path class="pl" d="M188 134 C176 128 176 112 182 104 Q185 96 192 99 Q196 101 194 108 Q199 112 196 120 Q196 128 188 134Z"/>
+  <path class="pf" d="M184 102 L176 108 M192 99 L194 108"/>
+  <path class="pl" d="M212 134 C200 126 202 106 208 96 C211 91 215 91 217 96 C223 106 224 126 212 134Z"/>
+  <circle class="pl" cx="212" cy="91" r="4.5"/>
+  <path class="pf" d="M212 100V128"/>
+
+  <!-- brows, eyes, kohl -->
+  <path class="pt" d="M148 192 Q172 177 196 190 M204 190 Q228 177 252 192"/>
+  <path class="pl" d="M152 210 Q172 194 192 208 Q172 222 152 210Z M208 208 Q228 194 248 210 Q228 222 208 208Z"/>
+  <path class="pf" d="M152 210 L138 219 M248 210 L262 219 M192 208 L196 216 M208 208 L204 216"/>
+  <circle class="ey" cx="172" cy="209" r="4.5"/><circle class="ey" cx="228" cy="209" r="4.5"/>
+
+  <!-- nose + lips -->
+  <path class="pf" d="M197 214 L194 252 Q200 262 206 252 L203 214"/>
+  <path class="pl" d="M176 282 Q188 275 200 280 Q212 275 224 282 Q200 302 176 282Z"/>
+  <path class="pf" d="M178 283 Q200 289 222 283"/>
+</svg>
+</div>
+
+<canvas id="bg"></canvas>
+<canvas id="cur"></canvas><div id="dot"></div>
+
+<div class="page">
+<nav>
+  <a href="#top">Data Behind Egypt</a>
+  <a href="#overview">Overview</a>
+  <a href="#pipeline">Pipeline</a>
+  <a href="#dashboards">Dashboards</a>
+  <a href="#team">Team</a>
+  <button id="theme" aria-label="Toggle day and night" title="Day / Night">
+    <svg class="ic-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    <svg class="ic-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+  </button>
+  <a class="cta" href="https://t.me/egyptian_heritage_ai_botbot" target="_blank" rel="noopener">Telegram Bot</a>
+</nav>
+
+<header class="hero" id="top">
+  <div class="pill rv">Digital Egypt Pioneers Initiative</div>
+  <h1 class="rv" style="--i:1"><span class="soft">Data Behind</span><br><span class="warm">Egypt</span></h1>
+  <p class="rv" style="--i:2">Scattered heritage data, brought together in one lakehouse, an interactive map, and a bilingual AI guide.</p>
+  <div class="btns rv" style="--i:3">
+    <a class="btn main" href="https://t.me/egyptian_heritage_ai_botbot" target="_blank" rel="noopener">Open Telegram Bot</a>
+    <a class="btn ghost" href="#dashboards">View Dashboards</a>
+  </div>
+  <div class="chev">MOVE YOUR MOUSE &bull; CLICK TO SCATTER THE PYRAMIDS</div>
+</header>
+
+<div class="tech rv">
+  <span>Python</span><span>Selenium</span><span>BeautifulSoup</span><span>Pandas</span><span>Databricks</span>
+  <span>Spark SQL</span><span>Medallion Architecture</span><span>Power BI</span><span>Gemini</span><span>Telegram</span>
+</div>
+
+<section id="overview">
+  <div class="head rv"><small>Dataset</small><h2>Built on <span class="warm">3,070</span> records</h2><p>Curated from multiple heritage sources across Egypt and the world.</p></div>
+  <div class="bento">
+    <div class="cell rv" style="--i:0"><b data-count="2765">0</b><span>Artifacts &amp; Monuments</span><small>4 major collections</small></div>
+    <div class="cell rv" style="--i:1"><b data-count="271">0</b><span>Museums</span><small>144 Egypt &bull; 127 Global</small></div>
+    <div class="cell rv" style="--i:2"><b data-count="34">0</b><span>Heritage Sites</span><small>Mapped across Egypt</small></div>
+    <div class="cell rv" style="--i:3"><b data-count="27">0</b><span>Governorates</span><small>+ 29 countries (global museums)</small></div>
+  </div>
+</section>
+
+<section id="pipeline">
+  <div class="head rv"><small>Architecture</small><h2>From web pages to an <span class="warm">AI guide</span></h2><p>One automated, repeatable pipeline.</p></div>
+  <div class="steps">
+    <div class="step rv" style="--c:var(--tealS);--i:0"><div class="dot">1</div><h4>Scrape</h4><p>Python, Selenium and BeautifulSoup collect raw records.</p></div>
+    <div class="step rv" style="--c:var(--bronze);--i:1"><div class="dot">2</div><h4>Bronze</h4><p>Raw CSV and Excel ingested as-is in Databricks.</p></div>
+    <div class="step rv" style="--c:var(--silver);--i:2"><div class="dot">3</div><h4>Silver</h4><p>Cleaned, deduplicated, nulls handled with Spark SQL.</p></div>
+    <div class="step rv" style="--c:var(--goldS);--i:3"><div class="dot">4</div><h4>Gold</h4><p>Curated, analysis-ready tables.</p></div>
+    <div class="step rv" style="--c:var(--blue);--i:4"><div class="dot">5</div><h4>Power BI</h4><p>Interactive dashboards and an Egypt map.</p></div>
+    <div class="step rv" style="--c:var(--tealS);--i:5"><div class="dot">6</div><h4>Telegram Bot</h4><p>Gemini on a continuous Databricks Job.</p></div>
+  </div>
+  <figure class="shot" style="margin-top:48px">
+    <div class="tilt"><div class="ph">
+      <img src="assets/infographic.png" data-n="infographic" alt="Data Behind Egypt infographic" onclick="openBox(this)" onerror="imgErr(this)">
+      <span class="sw"></span><span class="gl"></span><span class="curt"></span></div>
+      <figcaption><b>Project Infographic</b><span>Click to enlarge</span></figcaption></div>
+  </figure>
+</section>
+
+<section id="dashboards">
+  <div class="head rv"><small>Power BI</small><h2>See the <span class="warm">whole picture</span></h2><p>Explore the live dashboards, or view the screenshots.</p></div>
+
+  <div class="seg rv" role="tablist">
+    <button id="tabLive" role="tab">Live Dashboard</button>
+    <button id="tabImg" role="tab" class="on">Screenshots</button>
+  </div>
+
+  <div class="pane" id="paneLive">
+    <div class="seg sm">
+      <button class="sub-tab on" data-box="boxEgypt">Egypt Overview</button>
+      <button class="sub-tab" data-box="boxGlobal">Global Museums</button>
+    </div>
+    <div id="liveWrap">
+      <div class="livebox" id="boxEgypt">
+        <div class="pbi-container">
+          <iframe title="Data_behind_Egypt(1)" frameborder="0" allowfullscreen="true"
+            data-src="https://app.powerbi.com/view?r=eyJrIjoiNTJiNmIxZDQtNzRkYy00MzEyLWE3MDYtZjhmYjJlZjE2MzJiIiwidCI6IjIwODJkZTQ2LTFhZmEtNGI2NC1hNDQwLTY1NThmODBlOTg0MCIsImMiOjh9"></iframe>
+        </div>
+        <div class="livemsg"></div>
+      </div>
+      <div class="livebox" id="boxGlobal" style="display:none">
+        <div class="pbi-container">
+          <iframe title="Data_behind_Egypt" frameborder="0" allowfullscreen="true"
+            data-src="https://app.powerbi.com/view?r=eyJrIjoiMTJlY2ZjNzktNTY2MC00YTIwLTg1YzYtZDFhODIyMWIyN2QzIiwidCI6IjIwODJkZTQ2LTFhZmEtNGI2NC1hNDQwLTY1NThmODBlOTg0MCIsImMiOjh9"></iframe>
+        </div>
+        <div class="livemsg"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pane on" id="paneImg">
+    <div class="grid2">
+      <figure class="shot">
+        <div class="tilt"><div class="ph">
+          <img src="assets/dashboard-egypt.jpg" data-n="dashboard-egypt" alt="Egypt Overview dashboard" onclick="openBox(this)" onerror="imgErr(this)">
+          <span class="sw"></span><span class="gl"></span><span class="curt"></span></div>
+          <figcaption><b>Egypt Overview</b><span>Power BI</span></figcaption></div>
+      </figure>
+      <figure class="shot">
+        <div class="tilt"><div class="ph">
+          <img src="assets/dashboard-global.jpg" data-n="dashboard-global" alt="Global Museums dashboard" onclick="openBox(this)" onerror="imgErr(this)">
+          <span class="sw"></span><span class="gl"></span><span class="curt"></span></div>
+          <figcaption><b>Global Museums Overview</b><span>Power BI</span></figcaption></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="chatbot">
+  <div class="bot rv">
+    <div>
+      <h2>Ask the <span class="warm">museum guide</span></h2>
+      <ul>
+        <li>Answers strictly from curated Gold JSON data</li>
+        <li>Bilingual Arabic and English</li>
+        <li>Runs continuously as a Databricks Job</li>
+      </ul>
+      <div class="chips"><span class="chip">Gemini</span><span class="chip">python-telegram-bot</span><span class="chip">Databricks Jobs</span><span class="chip">asyncio</span></div>
+      <a class="btn main" href="https://t.me/egyptian_heritage_ai_botbot" target="_blank" rel="noopener">Chat on Telegram</a>
+    </div>
+    <div class="phone" id="phone">
+      <div class="hd"><i></i>Egyptian Heritage AI Bot</div>
+      <div class="m u" style="--d:.5" dir="rtl">فين المتحف المصري الكبير؟</div>
+      <div class="m a" style="--d:1.6">The Grand Egyptian Museum is in Giza, near the pyramids.</div>
+      <div class="m u" style="--d:3">Which museums are in Alexandria?</div>
+      <div class="note">Illustrative example</div>
+    </div>
+  </div>
+</section>
+
+<section id="team">
+  <div class="head rv"><small>Team 31</small><h2>The people <span class="warm">behind it</span></h2><p>Track: Microsoft Data Engineer &bull; ALX5_AIS5_S3</p></div>
+  <div class="team">
+    <div class="mem rv" style="--i:0"><div class="av">A</div><p>Ahmed El Sayed Abdel Ghani Hassan</p></div>
+    <div class="mem rv" style="--i:1"><div class="av">H</div><p>Hassan Ashraf Mohamed El Sayed Hagag</p></div>
+    <div class="mem rv" style="--i:2"><div class="av">M</div><p>Mohamed Said Farag Fathallah</p></div>
+    <div class="mem rv" style="--i:3"><div class="av">M</div><p>Mohamed Gomaa Abdelaziz Mohamed Sultan</p></div>
+    <div class="mem rv" style="--i:4"><div class="av">A</div><p>Amr Mohamed El Sayed Kenawy</p></div>
+  </div>
+  <p class="cred rv">Guided by Eng. Mohammed Hamed &bull; Skills Dynamix</p>
+</section>
+
+<footer>Data Behind Egypt &bull; Digital Egypt Pioneers Initiative</footer>
+</div>
+
+<div id="lb" onclick="this.classList.remove('on')"><img id="lbImg" alt=""></div>
+
+<script src="app.js"></script>
+</body>
+</html>
+<!-- END OF index.html -->
