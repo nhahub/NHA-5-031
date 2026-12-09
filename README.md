@@ -32,7 +32,13 @@ Databricks Data Warehouse (Medallion Architecture — SQL, Spark SQL, Python)
    └── Gold   : Curated, analysis-ready tables & exports (filtered columns for downstream use)
    ├──▶ Power BI Dashboard (Charts & Egypt Map visualization)
    └──▶ Databricks Job -> Telegram AI Chatbot (Gemini + python-telegram-bot, asyncio & threading)
+```
 
+---
+
+## Project Structure
+
+```text
 data behind egypt/
 ├─ AI/                         # Telegram AI chatbot source code (Gemini + python-telegram-bot)
 ├─ Data/
@@ -47,3 +53,10 @@ data behind egypt/
 │  ├─ Silver/                  # Silver transformation, cleaning, and validation SQL scripts
 │  └─ Gold/                    # Gold curated view/table SQL scripts
 └─ README.md
+```
+
+## PowerBI Dashboards
+
+<img width="1344" height="757" alt="Screenshot 2026-12-08 192901" src="https://github.com/user-attachments/assets/e19130d2-5409-42da-bd0a-eeb5e616cbc1" />
+
+<img width="1344" height="756" alt="Screenshot 2026-12-08 193118" src="https://github.com/user-attachments/assets/4fd287dc-f99e-452b-8915-baeb07efe2c9" />
