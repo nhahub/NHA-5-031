@@ -55,6 +55,11 @@ data behind egypt/
 └─ README.md
 ```
 
+## Unified Website
+
+<img width="1600" height="823" alt="WhatsApp Image 2026-12-09 at 16 59 05" src="https://github.com/user-attachments/assets/cdbff9c2-9ff8-4291-8022-29bb6634a794" />
+
+
 ## PowerBI Dashboards
 
 <img width="1344" height="757" alt="Screenshot 2026-12-08 192901" src="https://github.com/user-attachments/assets/e19130d2-5409-42da-bd0a-eeb5e616cbc1" />
